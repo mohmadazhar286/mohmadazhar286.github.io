@@ -208,7 +208,7 @@ function App() {
         <Section id="identifiers" eyebrow="Research identity" title="Identifiers and research profiles.">
           <div className="identifier-grid">
             {identifiers.map(([label, value, href]) => (
-              <a className="identifier" href={href} target="_blank" rel="noreferrer" key={label}>
+              <a className="identifier" href={href} target="_blank" rel="noopener noreferrer" key={label}>
                 <span>{label}</span>
                 <strong>{value}</strong>
                 <ArrowUpRight size={18} />
@@ -228,7 +228,7 @@ function App() {
             {publications.map(([venue, title, text, href]) => (
               <article className="publication" key={title}>
                 <p className="meta">{venue}</p>
-                <h3><a href={href} target="_blank" rel="noreferrer">{title}</a></h3>
+                <h3><a href={href} target="_blank" rel="noopener noreferrer">{title}</a></h3>
                 <p>{text}</p>
               </article>
             ))}
@@ -283,7 +283,7 @@ function App() {
           </div>
           <div className="contact-actions">
             <a className="button primary" href="mailto:mohmadazhar286@gmail.com">mohmadazhar286@gmail.com <Mail size={18} /></a>
-            <a className="button" href="https://in.linkedin.com/in/mohmadazhar286" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={18} /></a>
+            <a className="button" href="https://in.linkedin.com/in/mohmadazhar286" target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={18} /></a>
           </div>
         </section>
       </main>

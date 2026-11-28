@@ -2,7 +2,7 @@
 
 Project commands:
 - Setup: _none_
-- Test:  _none_
+- Test:  npm.cmd run check (zero-dependency sanity checks, scripts/check.mjs)
 - Lint:  _none_
 - Build: npm.cmd run build
 
